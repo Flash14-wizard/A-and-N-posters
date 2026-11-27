@@ -1,51 +1,29 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A & N POSTERS | Digital Design Studio</title>
+<title>A &amp; N POSTERS | Digital Design Studio</title>
 <meta name="description" content="Custom digital poster designs by A & N POSTERS.">
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-:root{
---bg:#09090d;
---surface:#171720;
---purple:#8b5cf6;
---light:#c4aaff;
---white:#fff;
---grey:#aaa;
-}
+:root{--bg:#09090d;--surface:#171720;--purple:#8b5cf6;--light:#c4aaff;--white:#fff;--grey:#aaa}
 body{font-family:Arial,sans-serif;background:var(--bg);color:white;line-height:1.6}
 a{text-decoration:none;color:inherit}
-header{
-position:sticky;top:0;z-index:10;
-background:#0b0b10;padding:18px 7%;
-display:flex;justify-content:space-between;align-items:center;
-border-bottom:1px solid #292936
-}
+header{position:sticky;top:0;z-index:10;background:#0b0b10;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292936}
 .logo{font-size:25px;font-weight:900;letter-spacing:2px}
 .logo span{color:var(--purple)}
 nav{display:flex;gap:20px}
 nav a{font-size:13px;color:#ddd}
 nav a:hover{color:var(--light)}
-.hero{
-min-height:570px;padding:90px 8%;
-display:flex;flex-direction:column;justify-content:center;
-background:linear-gradient(90deg,#09090df2,#09090d88),
-url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600") center/cover
-}
+.hero{min-height:570px;padding:90px 8%;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,#09090df2,#09090d88),url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600") center/cover}
 .tag{color:var(--light);letter-spacing:4px;font-size:12px}
 .hero h1{font-size:clamp(45px,8vw,85px);line-height:1.1;margin:25px 0}
 .hero h1 span{color:var(--purple)}
 .hero p{color:#ccc;max-width:480px;margin-bottom:30px}
-.btn{
-display:inline-block;background:var(--purple);color:white;
-padding:14px 25px;border:0;border-radius:5px;
-font-weight:bold;cursor:pointer
-}
+.btn{display:inline-block;background:var(--purple);color:white;padding:14px 25px;border:0;border-radius:5px;font-weight:bold;cursor:pointer}
 .btn:hover{background:#7041d9}
 section{padding:75px 8%}
 .title{font-size:35px;margin-bottom:12px}
@@ -65,29 +43,25 @@ section{padding:75px 8%}
 .about p{color:#bbb;max-width:700px;margin:15px 0}
 .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
 .portfolio img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:7px}
+.portfolio-note{font-size:12px;color:var(--grey);margin-top:12px}
 .order{background:#111119}
 form{max-width:650px;background:var(--surface);padding:28px;border-radius:10px}
 label{display:block;font-weight:bold;font-size:14px;margin:17px 0 7px}
-input,select,textarea{
-width:100%;padding:13px;background:#0c0c13;
-color:white;border:1px solid #393946;border-radius:5px;font:inherit
-}
+input,select,textarea{width:100%;padding:13px;background:#0c0c13;color:white;border:1px solid #393946;border-radius:5px;font:inherit}
 textarea{height:110px;resize:vertical}
 form button{width:100%;margin-top:25px}
-.payment{
-margin-top:25px;padding:20px;background:#211738;
-border:1px solid #59417d;border-radius:8px
-}
+.estimate{margin-top:16px;padding:13px;background:#211738;border:1px solid #59417d;border-radius:7px;color:var(--light);font-weight:bold}
+.payment{margin-top:25px;padding:20px;background:#211738;border:1px solid #59417d;border-radius:8px}
 .payment h3{color:var(--light);margin-bottom:10px}
 .payment p{font-size:14px;color:#ddd;margin:5px 0}
-.disclaimer{
-margin-top:20px;padding:15px;background:#292018;
-border-left:4px solid #d69b48;color:#eee;font-size:13px
-}
+.disclaimer{margin-top:20px;padding:15px;background:#292018;border-left:4px solid #d69b48;color:#eee;font-size:13px}
+.disclaimer p{margin-top:8px}
 .contact{text-align:center}
 .contact p{color:var(--grey);margin:12px 0}
+.contact a{color:var(--light);text-decoration:underline}
 footer{background:#050508;text-align:center;padding:35px 8%;border-top:1px solid #292936}
 footer p{color:#888;font-size:13px;margin-top:8px}
+
 @media(max-width:700px){
 header{flex-direction:column;gap:15px}
 nav{flex-wrap:wrap;justify-content:center;gap:12px}
@@ -102,197 +76,393 @@ section{padding:55px 6%}
 <body>
 
 <header>
-<div class="logo">A <span>&</span> N POSTERS.</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#services">Services</a>
-<a href="#about">About</a>
-<a href="#portfolio">Portfolio</a>
-<a href="#pricing">Prices</a>
-<a href="#order">Order</a>
-</nav>
+  <div class="logo">A <span>&amp;</span> N POSTERS.</div>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#team">Team</a>
+    <a href="#pricing">Prices</a>
+    <a href="#order">Order</a>
+  </nav>
 </header>
 
 <main>
 
 <div class="hero" id="home">
-<div class="tag">DIGITAL POSTER DESIGN STUDIO</div>
-<h1>YOUR IDEAS.<br><span>OUR CREATION.</span></h1>
-<p>We transform your imagination into professional, creative and eye-catching digital posters.</p>
-<a href="#order" class="btn">ORDER YOUR POSTER →</a>
+  <div class="tag">DIGITAL POSTER DESIGN STUDIO</div>
+  <h1>YOUR IDEAS.<br><span>OUR CREATION.</span></h1>
+  <p>We transform your imagination into professional, creative and eye-catching digital posters.</p>
+  <a href="#order" class="btn">ORDER YOUR POSTER →</a>
 </div>
 
 <section id="services">
-<h2 class="title">OUR SERVICES</h2>
-<p class="sub">Creative designs made around your ideas.</p>
+  <h2 class="title">OUR SERVICES</h2>
+  <p class="sub">Creative designs made around your ideas.</p>
 
-<div class="services">
-<div class="service">
-<img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=700" alt="Movie design">
-<div class="info"><h3>Movie Posters</h3><p>Cinematic promotional artwork.</p></div>
-</div>
-<div class="service">
-<img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=700" alt="Sports design">
-<div class="info"><h3>Sports Posters</h3><p>Bold sports-inspired designs.</p></div>
-</div>
-<div class="service">
-<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700" alt="Event design">
-<div class="info"><h3>Event Posters</h3><p>Promotional artwork for events.</p></div>
-</div>
-<div class="service">
-<img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=700" alt="Custom design">
-<div class="info"><h3>Custom Posters</h3><p>Your imagination, our creativity.</p></div>
-</div>
-</div>
+  <div class="services">
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=700" alt="Movie design example">
+      <div class="info">
+        <h3>Movie Posters</h3>
+        <p>Cinematic promotional artwork.</p>
+      </div>
+    </div>
+
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=700" alt="Sports design example">
+      <div class="info">
+        <h3>Sports Posters</h3>
+        <p>Bold sports-inspired designs.</p>
+      </div>
+    </div>
+
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700" alt="Event design example">
+      <div class="info">
+        <h3>Event Posters</h3>
+        <p>Promotional artwork for events.</p>
+      </div>
+    </div>
+
+    <div class="service">
+      <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=700" alt="Custom design example">
+      <div class="info">
+        <h3>Custom Posters</h3>
+        <p>Your imagination, our creativity.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="launch" id="pricing">
-<div class="tag">SPECIAL LAUNCH OFFER</div>
-<h2 class="title">OUR PRICES</h2>
-<p class="sub">Affordable digital poster designs.</p>
-<div class="prices">
-<div class="price">
-<h3>FIRST WEEK OFFER</h3>
-<h2>R25</h2>
-<p>Per poster · Launch week</p>
-</div>
-<div class="price">
-<h3>STANDARD PRICE</h3>
-<h2>R50</h2>
-<p>Per poster · Afterwards</p>
-</div>
-</div>
+  <div class="tag" id="offerTag">SPECIAL LAUNCH OFFER</div>
+  <h2 class="title">OUR PRICES</h2>
+  <p class="sub" id="offerStatus">
+    R25 per poster until Wednesday, 2 December 2026.
+    R50 from Thursday, 3 December 2026.
+  </p>
+
+  <div class="prices">
+    <div class="price">
+      <h3 id="launchPriceTitle">LAUNCH OFFER</h3>
+      <h2>R25</h2>
+      <p id="launchPriceNote">Per poster · Until 2 December 2026</p>
+    </div>
+
+    <div class="price">
+      <h3 id="standardPriceTitle">STANDARD PRICE</h3>
+      <h2>R50</h2>
+      <p id="standardPriceNote">Per poster · From 3 December 2026</p>
+    </div>
+  </div>
 </section>
 
 <section class="about" id="about">
-<div class="tag">WHO WE ARE</div>
-<h2 class="title">ABOUT A & N POSTERS</h2>
-<p>A & N POSTERS is a creative digital design studio founded by two friends with a passion for creativity and visual design.</p>
-<p>We turn customer ideas into eye-catching digital posters, from movie artwork to sports designs and event promotions.</p>
-<p><strong>YOUR IDEAS. OUR CREATION.</strong></p>
+  <div class="tag">WHO WE ARE</div>
+  <h2 class="title">ABOUT A &amp; N POSTERS</h2>
+  <p>A &amp; N POSTERS is a creative digital design studio founded by two friends with a passion for creativity and visual design.</p>
+  <p>We turn customer ideas into eye-catching digital posters, from movie artwork to sports designs and event promotions.</p>
+  <p><strong>YOUR IDEAS. OUR CREATION.</strong></p>
+</section>
+
+<section class="about" id="team">
+  <div class="tag">MEET THE TEAM</div>
+  <h2 class="title">THE PEOPLE BEHIND THE POSTERS</h2>
+
+  <p>
+    <strong>Nathan — Co-founder &amp; Head Designer:</strong>
+    Creates the posters and turns customer ideas into designs.
+    <br><br>
+
+    <strong>Aurayn — Co-founder &amp; Marketing Manager:</strong>
+    Promotes A &amp; N POSTERS and helps attract customers.
+    <br><br>
+
+    <strong>Malachi (MJ) — Customer Service Assistant:</strong>
+    Helps with customer questions through the business email, with appropriate supervision.
+    <br><br>
+
+    <strong>Levi — Quality Control Assistant:</strong>
+    Checks finished posters for spelling mistakes, missing details and design errors before they are sent to customers.
+  </p>
 </section>
 
 <section id="portfolio">
-<h2 class="title">OUR PORTFOLIO</h2>
-<p class="sub">Creative inspiration and examples of poster artwork.</p>
-<div class="portfolio">
-<img src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=600" alt="Artwork">
-<img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=600" alt="Artwork">
-<img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600" alt="Artwork">
-</div>
+  <h2 class="title">OUR PORTFOLIO</h2>
+  <p class="sub">Creative inspiration and examples of poster artwork.</p>
+
+  <div class="portfolio">
+    <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=600" alt="Artwork inspiration example one">
+    <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=600" alt="Artwork inspiration example two">
+    <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600" alt="Artwork inspiration example three">
+  </div>
+
+  <p class="portfolio-note">
+    These are inspiration images, not completed customer work.
+    Our own designs will be added here.
+  </p>
 </section>
 
 <section class="order" id="order">
-<h2 class="title">ORDER YOUR POSTER</h2>
-<p class="sub">Tell us about your idea and choose your payment method.</p>
+  <h2 class="title">ORDER YOUR POSTER</h2>
+  <p class="sub">Tell us about your idea and choose your payment method.</p>
 
-<form id="orderForm">
+  <form id="orderForm">
 
-<label for="name">Your name</label>
-<input id="name" required placeholder="Your full name">
+    <label for="name">Your name</label>
+    <input id="name" name="name" required maxlength="80" autocomplete="name" placeholder="Your full name">
 
-<label for="email">Your email</label>
-<input id="email" type="email" required placeholder="Your email address">
+    <label for="email">Your email</label>
+    <input id="email" name="email" type="email" required maxlength="120" autocomplete="email" placeholder="Your email address">
 
-<label for="type">Poster category</label>
-<select id="type">
-<option>Movie Poster</option>
-<option>Sports Poster</option>
-<option>Event Poster</option>
-<option>Business Advertisement</option>
-<option>Custom Poster</option>
-</select>
+    <label for="type">Poster category</label>
+    <select id="type" name="type" required>
+      <option>Movie Poster</option>
+      <option>Sports Poster</option>
+      <option>Event Poster</option>
+      <option>Business Advertisement</option>
+      <option>Custom Poster</option>
+    </select>
 
-<label for="quantity">Number of posters</label>
-<input id="quantity" type="number" min="1" value="1" required>
+    <label for="quantity">Number of posters</label>
+    <input id="quantity" name="quantity" type="number" min="1" max="20" step="1" value="1" required>
 
-<label for="description">Describe your poster idea</label>
-<textarea id="description" required placeholder="Tell us what you want..."></textarea>
+    <label for="description">Describe your poster idea</label>
+    <textarea id="description" name="description" required maxlength="1500" placeholder="Tell us what you want..."></textarea>
 
-<label for="payment">Preferred payment method</label>
-<select id="payment" required>
-<option value="">Choose payment method</option>
-<option>CashSend</option>
-<option>eWallet (Cash Wallet)</option>
-</select>
+    <label for="payment">Preferred payment method</label>
+    <select id="payment" name="payment" required>
+      <option value="">Choose payment method</option>
+      <option>CashSend</option>
+      <option>eWallet (Cash Wallet)</option>
+    </select>
 
-<div class="payment">
-<h3>ACCEPTED PAYMENT METHODS</h3>
-<p>✓ CashSend</p>
-<p>✓ eWallet (Cash Wallet)</p>
-<p>✗ Card payments not accepted</p>
-<p>✗ Other payment methods not accepted</p>
-<p style="margin-top:12px">Payment instructions will be provided after your order is reviewed and confirmed.</p>
-</div>
+    <div class="estimate" id="estimate" aria-live="polite">
+      Estimated total: R25
+    </div>
 
-<div class="disclaimer">
-<strong>IMPORTANT DISCLAIMER</strong>
-<p>Submitting this form is an order enquiry, not a completed purchase. Your order is only confirmed once A & N POSTERS has contacted you and agreed to the design and payment arrangements.</p>
-<p>Only CashSend and eWallet payments are accepted. Do not send money before receiving and verifying official payment instructions from A & N POSTERS.</p>
-<p>All products are digital posters. No physical printing or delivery is currently offered.</p>
-</div>
+    <div class="payment">
+      <h3>ACCEPTED PAYMENT METHODS</h3>
+      <p>✓ CashSend</p>
+      <p>✓ eWallet (Cash Wallet)</p>
+      <p>✗ Card payments not accepted</p>
+      <p>✗ Other payment methods not accepted</p>
+      <p style="margin-top:12px">
+        Payment instructions will be provided after your order is reviewed and confirmed.
+      </p>
+    </div>
 
-<button class="btn" type="submit">SEND ORDER ENQUIRY →</button>
-</form>
+    <div class="disclaimer">
+      <strong>IMPORTANT DISCLAIMER</strong>
+
+      <p>
+        Submitting this form is an order enquiry, not a completed purchase.
+        Your order is only confirmed once A &amp; N POSTERS has contacted you
+        and agreed to the design and payment arrangements.
+      </p>
+
+      <p>
+        Only CashSend and eWallet payments are accepted.
+        Do not send money before receiving and verifying official payment
+        instructions from A &amp; N POSTERS.
+      </p>
+
+      <p>
+        All products are digital posters. No physical printing or delivery
+        is currently offered.
+      </p>
+
+      <p>
+        When you press the button, your email app should open with the order
+        details. You must press Send in that app. This website does not
+        automatically store or send orders.
+      </p>
+    </div>
+
+    <button class="btn" type="submit">SEND ORDER ENQUIRY →</button>
+  </form>
 </section>
 
 <section class="contact">
-<div class="tag">GET IN TOUCH</div>
-<h2 class="title">LET'S CREATE SOMETHING.</h2>
-<p>Have an idea? Contact our design studio.</p>
-<p>Email: <a href="mailto:nunu.robinson21@gmail.com">nunu.robinson21@gmail.com</a></p>
-<p>WhatsApp contacts coming soon.</p>
+  <div class="tag">GET IN TOUCH</div>
+  <h2 class="title">LET'S CREATE SOMETHING.</h2>
+  <p>Have an idea? Contact our design studio.</p>
+  <p>
+    Email:
+    <a href="mailto:nunu.robinson21@gmail.com">
+      nunu.robinson21@gmail.com
+    </a>
+  </p>
+  <p>WhatsApp contacts coming soon.</p>
 </section>
 
 </main>
 
 <footer>
-<div class="logo">A <span>&</span> N POSTERS.</div>
-<p>YOUR IDEAS. OUR CREATION.</p>
-<p>Digital Poster Design Studio</p>
-<p>© 2026 A & N POSTERS. All Rights Reserved.</p>
+  <div class="logo">A <span>&amp;</span> N POSTERS.</div>
+  <p>YOUR IDEAS. OUR CREATION.</p>
+  <p>Digital Poster Design Studio</p>
+  <p>© 2026 A &amp; N POSTERS. All Rights Reserved.</p>
 </footer>
 
 <script>
-document.getElementById("orderForm").addEventListener("submit",function(e){
-e.preventDefault();
 
-const name=document.getElementById("name").value;
-const email=document.getElementById("email").value;
-const type=document.getElementById("type").value;
-const quantity=Number(document.getElementById("quantity").value);
-const description=document.getElementById("description").value;
-const payment=document.getElementById("payment").value;
+/*
+  R25 launch offer runs through Wednesday, 2 December 2026,
+  South African time.
 
-if(!Number.isInteger(quantity)||quantity<1){
-alert("Please enter a valid poster quantity.");
-return;
+  R50 standard pricing begins Thursday, 3 December 2026.
+
+  The website checks the date automatically.
+*/
+
+const OFFER_END_DATE = "2026-12-02";
+const SOUTH_AFRICA_TIME_ZONE = "Africa/Johannesburg";
+
+function getSouthAfricanDate() {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: SOUTH_AFRICA_TIME_ZONE,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit"
+  }).formatToParts(new Date());
+
+  const values = Object.fromEntries(
+    parts.map(part => [part.type, part.value])
+  );
+
+  return values.year + "-" + values.month + "-" + values.day;
 }
 
-const price=25;
-const message=
-"NEW A & N POSTERS ORDER\n\n"+
-"Name: "+name+"\n"+
-"Email: "+email+"\n"+
-"Poster type: "+type+"\n"+
-"Quantity: "+quantity+"\n"+
-"Estimated total at launch price: R"+(quantity*price)+"\n"+
-"Preferred payment: "+payment+"\n\n"+
-"Poster details: "+description+"\n\n"+
-"Please contact me to confirm my order.";
+function getPricePerPoster() {
+  return getSouthAfricanDate() <= OFFER_END_DATE ? 25 : 50;
+}
 
-const link="mailto:nunu.robinson21@gmail.com?subject="+
-encodeURIComponent("New A & N Posters Order")+
-"&body="+encodeURIComponent(message);
+const form = document.getElementById("orderForm");
+const quantityInput = document.getElementById("quantity");
+const estimate = document.getElementById("estimate");
 
-window.location.href=link;
+const offerTag = document.getElementById("offerTag");
+const offerStatus = document.getElementById("offerStatus");
+
+const launchPriceTitle = document.getElementById("launchPriceTitle");
+const launchPriceNote = document.getElementById("launchPriceNote");
+
+const standardPriceTitle = document.getElementById("standardPriceTitle");
+const standardPriceNote = document.getElementById("standardPriceNote");
+
+function updateOfferDisplay() {
+  const offerActive = getPricePerPoster() === 25;
+
+  offerTag.textContent = offerActive
+    ? "SPECIAL LAUNCH OFFER"
+    : "STANDARD PRICING";
+
+  launchPriceTitle.textContent = offerActive
+    ? "CURRENT LAUNCH OFFER"
+    : "LAUNCH OFFER ENDED";
+
+  launchPriceNote.textContent = offerActive
+    ? "Per poster · Until 2 December 2026"
+    : "Ended after Wednesday, 2 December 2026";
+
+  standardPriceTitle.textContent = offerActive
+    ? "UPCOMING STANDARD PRICE"
+    : "CURRENT STANDARD PRICE";
+
+  standardPriceNote.textContent =
+    "R50 per poster · From 3 December 2026";
+
+  offerStatus.textContent = offerActive
+    ? "The R25 launch offer is still on! It ends after Wednesday, 2 December 2026. R50 per poster from Thursday, 3 December 2026."
+    : "The launch offer has ended. Standard pricing of R50 per poster is now active.";
+}
+
+function updateEstimate() {
+  const pricePerPoster = getPricePerPoster();
+
+  updateOfferDisplay();
+
+  const quantity = Number(quantityInput.value);
+
+  if (
+    Number.isInteger(quantity) &&
+    quantity >= 1 &&
+    quantity <= 20
+  ) {
+    estimate.textContent =
+      "Estimated total: R" + (quantity * pricePerPoster);
+  } else {
+    estimate.textContent =
+      "Enter a quantity from 1 to 20.";
+  }
+}
+
+quantityInput.addEventListener("input", updateEstimate);
+
+updateEstimate();
+
+// Recheck regularly in case someone leaves the page open overnight.
+setInterval(updateEstimate, 60000);
+
+form.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  if (!form.reportValidity()) return;
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const type = document.getElementById("type").value;
+  const quantity = Number(quantityInput.value);
+  const description = document.getElementById("description").value.trim();
+  const payment = document.getElementById("payment").value;
+
+  if (
+    !Number.isInteger(quantity) ||
+    quantity < 1 ||
+    quantity > 20
+  ) {
+    alert("Please enter a whole number from 1 to 20.");
+    return;
+  }
+
+  const pricePerPoster = getPricePerPoster();
+  const total = quantity * pricePerPoster;
+
+  const priceLabel = pricePerPoster === 25
+    ? "Launch offer price"
+    : "Standard price";
+
+  const message =
+    "NEW A & N POSTERS ORDER\n\n" +
+    "Name: " + name + "\n" +
+    "Email: " + email + "\n" +
+    "Poster type: " + type + "\n" +
+    "Quantity: " + quantity + "\n" +
+    priceLabel + ": R" + pricePerPoster + " per poster\n" +
+    "Estimated total: R" + total + "\n" +
+    "Preferred payment: " + payment + "\n\n" +
+    "Poster details: " + description + "\n\n" +
+    "Please contact me to confirm my order.";
+
+  const subject = encodeURIComponent("New A & N Posters Order");
+  const body = encodeURIComponent(message);
+
+  const mailto =
+    "mailto:nunu.robinson21@gmail.com?subject=" +
+    subject + "&body=" + body;
+
+  alert(
+    "Your email app will open with your order details. " +
+    "Please check the message and press Send to submit your enquiry."
+  );
+
+  window.location.href = mailto;
 });
+
 </script>
-
-</body>
-</html>
-
-
 
 </body>
 </html>
