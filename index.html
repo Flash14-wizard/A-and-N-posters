@@ -35,7 +35,7 @@ section{padding:75px 8%}
 .info{padding:18px}
 .info p{color:var(--grey);font-size:14px;margin-top:6px}
 .launch{background:linear-gradient(135deg,#251440,#11111a);text-align:center}
-.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:600px;margin:30px auto}
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1050px;margin:30px auto}
 .price{background:#171724;border:1px solid #49346d;padding:25px;border-radius:9px}
 .price h2{font-size:42px;color:var(--light)}
 .price h3{color:var(--purple)}
@@ -155,9 +155,14 @@ section{padding:55px 6%}
       <p id="launchPriceNote">Per poster · Until 2 December 2026</p>
     </div>
     <div class="price">
+      <h3 id="christmasPriceTitle">UPCOMING CHRISTMAS SPECIAL</h3>
+      <h2 id="christmasPrice">R27.50</h2>
+      <p id="christmasPriceNote">Per poster · 3–25 December 2026 · 45% off</p>
+    </div>
+    <div class="price">
       <h3 id="standardPriceTitle">STANDARD PRICE</h3>
       <h2 id="standardPrice">R50</h2>
-      <p id="standardPriceNote">Normal price per poster</p>
+      <p id="standardPriceNote">From 26 December 2026</p>
     </div>
   </div>
 </section>
@@ -335,10 +340,13 @@ const offerStatus = document.getElementById("offerStatus");
 
 const launchPriceTitle = document.getElementById("launchPriceTitle");
 const launchPriceNote = document.getElementById("launchPriceNote");
+const christmasPriceTitle = document.getElementById("christmasPriceTitle");
+const christmasPriceNote = document.getElementById("christmasPriceNote");
 const standardPriceTitle = document.getElementById("standardPriceTitle");
 const standardPriceNote = document.getElementById("standardPriceNote");
 
 const currentPrice = document.getElementById("currentPrice");
+const christmasPrice = document.getElementById("christmasPrice");
 const standardPrice = document.getElementById("standardPrice");
 
 function updateOfferDisplay() {
@@ -354,9 +362,13 @@ function updateOfferDisplay() {
     currentPrice.textContent = "R25";
     launchPriceNote.textContent = "Per poster · Until 2 December 2026";
 
-    standardPriceTitle.textContent = "UPCOMING STANDARD PRICE";
+    christmasPriceTitle.textContent = "UPCOMING CHRISTMAS SPECIAL";
+    christmasPrice.textContent = "R27.50";
+    christmasPriceNote.textContent = "Per poster · 3–25 December 2026 · 45% off";
+
+    standardPriceTitle.textContent = "STANDARD PRICE";
     standardPrice.textContent = "R50";
-    standardPriceNote.textContent = "From Thursday, 3 December 2026";
+    standardPriceNote.textContent = "From 26 December 2026";
 
     offerStatus.textContent =
       "The R25 launch offer ends after Wednesday, 2 December 2026. Then our Christmas sale begins!";
@@ -368,9 +380,13 @@ function updateOfferDisplay() {
     currentPrice.textContent = "R27.50";
     launchPriceNote.textContent = "Per poster · 45% off the normal R50 price";
 
-    standardPriceTitle.textContent = "NORMAL PRICE";
+    christmasPriceTitle.textContent = "CURRENT CHRISTMAS SPECIAL";
+    christmasPrice.textContent = "R27.50";
+    christmasPriceNote.textContent = "Per poster · 45% off the normal R50 price";
+
+    standardPriceTitle.textContent = "UPCOMING STANDARD PRICE";
     standardPrice.textContent = "R50";
-    standardPriceNote.textContent = "Save R22.50 per poster · Sale ends 25 December";
+    standardPriceNote.textContent = "From 26 December 2026";
 
     offerStatus.textContent =
       "Celebrate with A & N POSTERS! Get 45% off every poster from 3–25 December 2026. Pay just R27.50 instead of R50.";
@@ -382,9 +398,13 @@ function updateOfferDisplay() {
     currentPrice.textContent = "R50";
     launchPriceNote.textContent = "Per poster · Standard price";
 
-    standardPriceTitle.textContent = "THANK YOU!";
+    christmasPriceTitle.textContent = "CHRISTMAS SPECIAL";
+    christmasPrice.textContent = "ENDED";
+    christmasPriceNote.textContent = "The Christmas sale ended on 25 December 2026";
+
+    standardPriceTitle.textContent = "CURRENT STANDARD PRICE";
     standardPrice.textContent = "R50";
-    standardPriceNote.textContent = "Our Christmas sale has ended";
+    standardPriceNote.textContent = "Per poster · From 26 December 2026";
 
     offerStatus.textContent =
       "Our Christmas sale has ended. Thank you for supporting A & N POSTERS!";
