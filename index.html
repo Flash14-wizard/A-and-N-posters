@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>A &amp; N POSTERS | Digital Design Studio</title>
 <meta name="description" content="Custom digital poster designs by A & N POSTERS.">
+
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2309090d'/%3E%3Ctext x='50' y='61' font-size='34' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23c4aaff'%3EA%26N%3C/text%3E%3C/svg%3E">
 
 <style>
@@ -148,9 +149,10 @@ section{padding:55px 6%}
   <div class="tag" id="offerTag">SPECIAL LAUNCH OFFER</div>
   <h2 class="title">OUR PRICES</h2>
   <p class="sub" id="offerStatus">R25 per poster until Wednesday, 2 December 2026.</p>
+
   <div class="prices">
     <div class="price">
-      <h3 id="launchPriceTitle">LAUNCH OFFER</h3>
+      <h3 id="launchPriceTitle">CURRENT LAUNCH OFFER</h3>
       <h2 id="currentPrice">R25</h2>
       <p id="launchPriceNote">Per poster · Until 2 December 2026</p>
     </div>
@@ -249,14 +251,8 @@ section{padding:55px 6%}
       <p>When you press the button, WhatsApp opens with your order details prepared. You must review the message and press Send. This website does not automatically store or send orders.</p>
     </div>
 
-    <label for="contactPerson">Send your order to</label>
-    <select id="contactPerson" name="contactPerson" required>
-      <option value="aurayn">Aurayn — Marketing Manager</option>
-      <option value="nathan">Nathan — Head Designer</option>
-    </select>
-
     <button class="btn" type="submit">SEND ORDER ENQUIRY ON WHATSAPP →</button>
-    <p style="color:#aaa;font-size:12px;margin-top:12px">WhatsApp will open with your message prepared. Please review it and press Send. Your order is not submitted until you send the message.</p>
+    <p style="color:#aaa;font-size:12px;margin-top:12px">Your order will be directed to Nathan. WhatsApp will open with your message prepared. Please review it and press Send.</p>
   </form>
 </section>
 
@@ -265,7 +261,6 @@ section{padding:55px 6%}
   <h2 class="title">LET'S CREATE SOMETHING.</h2>
   <p>Have an idea? Contact our design studio.</p>
   <p>Customer service: <a href="mailto:melly.robinson25@gmail.com">melly.robinson25@gmail.com</a></p>
-  <p>WhatsApp — Aurayn: <a href="https://wa.me/27641014392" target="_blank" rel="noopener">+27 64 101 4392</a></p>
   <p>WhatsApp — Nathan: <a href="https://wa.me/27703366365" target="_blank" rel="noopener">+27 70 336 6365</a></p>
   <p style="font-size:12px">Digital poster design only. Orders are confirmed after the team reviews your enquiry.</p>
 </section>
@@ -281,17 +276,22 @@ section{padding:55px 6%}
 
 <script>
 /*
-  A & N POSTERS seasonal pricing (South African time):
+  A & N POSTERS seasonal pricing — South African time.
 
   R25 launch offer through 2 December 2026.
-  45% Christmas discount (R27.50) from 3–25 December 2026 inclusive.
+  45% Christmas discount (R27.50) from 3–25 December 2026.
   Normal R50 price and purple/black theme return on 26 December 2026.
+
+  All website orders are directed to Nathan.
 */
 
 const OFFER_END_DATE = "2026-12-02";
 const CHRISTMAS_START_DATE = "2026-12-03";
 const CHRISTMAS_END_DATE = "2026-12-25";
 const SOUTH_AFRICA_TIME_ZONE = "Africa/Johannesburg";
+
+// Nathan is the only WhatsApp order contact.
+const NATHAN_WHATSAPP = "27703366365";
 
 function getSouthAfricanDate() {
   const parts = new Intl.DateTimeFormat("en-CA", {
@@ -301,7 +301,9 @@ function getSouthAfricanDate() {
     day: "2-digit"
   }).formatToParts(new Date());
 
-  const values = Object.fromEntries(parts.map(part => [part.type, part.value]));
+  const values = Object.fromEntries(
+    parts.map(part => [part.type, part.value])
+  );
 
   return values.year + "-" + values.month + "-" + values.day;
 }
@@ -352,8 +354,10 @@ const standardPrice = document.getElementById("standardPrice");
 function updateOfferDisplay() {
   const campaign = getCampaign();
 
-  // Automatically turn the Christmas theme on or off.
-  document.body.classList.toggle("christmas", campaign === "christmas");
+  document.body.classList.toggle(
+    "christmas",
+    campaign === "christmas"
+  );
 
   if (campaign === "launch") {
     offerTag.textContent = "SPECIAL LAUNCH OFFER";
@@ -428,10 +432,10 @@ function updateEstimate() {
 
 quantityInput.addEventListener("input", updateEstimate);
 
-// Update immediately when the page loads.
+// Update when the page loads.
 updateEstimate();
 
-// Check every minute in case someone leaves the page open overnight.
+// Check every minute if the page stays open.
 setInterval(updateEstimate, 60000);
 
 form.addEventListener("submit", function(event) {
@@ -442,7 +446,6 @@ form.addEventListener("submit", function(event) {
   const name = document.getElementById("name").value.trim();
   const email = document.getElementById("email").value.trim();
   const type = document.getElementById("type").value;
-  const contactPerson = document.getElementById("contactPerson").value;
   const quantity = Number(quantityInput.value);
   const description = document.getElementById("description").value.trim();
   const payment = document.getElementById("payment").value;
@@ -452,7 +455,7 @@ form.addEventListener("submit", function(event) {
     return;
   }
 
-  // Recheck the campaign at the moment the customer places the enquiry.
+  // Recheck the campaign when the customer submits the enquiry.
   const campaign = getCampaign();
   const pricePerPoster = getPricePerPoster();
   const total = quantity * pricePerPoster;
@@ -477,13 +480,8 @@ form.addEventListener("submit", function(event) {
     "Poster details: " + description + "\n\n" +
     "Please contact me to confirm my order.";
 
-  const whatsappNumbers = {
-    aurayn: "27641014392",
-    nathan: "27703366365"
-  };
-
   const whatsappUrl =
-    "https://wa.me/" + whatsappNumbers[contactPerson] +
+    "https://wa.me/" + NATHAN_WHATSAPP +
     "?text=" + encodeURIComponent(message);
 
   window.open(whatsappUrl, "_blank", "noopener,noreferrer");
